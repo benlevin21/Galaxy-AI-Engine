@@ -1,0 +1,164 @@
+client_id: nationwide
+
+business_name: Nationwide Foot & Ankle Care, P.C.
+
+industry: Podiatry and Foot & Ankle Care
+
+website: https://nationwidefootandankle.com
+
+primary_locations:
+  - Livonia, Michigan
+  - Royal Oak, Michigan
+
+addresses:
+  - 13407 Farmington Road, Suite 102, Livonia, MI 48150
+  - 32121 Woodward Avenue, Suite 201, Royal Oak, MI 48073
+
+company_details:
+  service_type: Podiatric Medical Practice
+  service_area: Metro Detroit
+  appointment_type:
+    - In-office appointments
+    - House calls
+    - Mobile visits (where available)
+
+service_areas:
+  - Livonia
+  - Royal Oak
+  - Metro Detroit
+  - Wayne County
+  - Oakland County
+
+target_audiences:
+  - Adults
+  - Seniors
+  - Athletes
+  - Diabetic patients
+  - Parents seeking pediatric foot care
+  - Patients with chronic foot pain
+  - Patients with acute foot or ankle injuries
+
+services:
+
+  general:
+    - Foot pain treatment
+    - Heel pain
+    - Plantar fasciitis
+    - Achilles tendonitis
+    - Flat feet
+    - Bunions
+    - Hammertoes
+    - Corns and calluses
+    - Ingrown toenails
+    - Toenail fungus
+    - Warts
+    - Arthritis
+    - Rheumatoid foot conditions
+    - Morton’s neuroma
+    - Leg cramps
+    - Burning feet
+
+  sports_medicine:
+    - Sports injuries
+    - Ankle sprains
+    - Foot and ankle trauma
+    - Stress fractures
+    - Running injuries
+    - Return-to-play rehabilitation
+
+  diabetic_care:
+    - Diabetic foot exams
+    - Diabetic wound care
+    - Ulcer prevention
+    - Limb preservation
+    - Neuropathy evaluation
+
+  pediatric:
+    - Pediatric foot care
+    - Flat feet in children
+    - In-toeing
+    - Out-toeing
+    - Toe walking
+    - Growing pains
+    - Pediatric sports injuries
+
+  advanced_treatments:
+    - Shockwave therapy
+    - PRP therapy
+    - Hyperbaric oxygen therapy
+    - Custom orthotics
+    - Physical therapy
+
+  surgery:
+    - Bunion surgery
+    - Hammertoe surgery
+    - Flat foot reconstruction
+    - Tendon repair
+    - Toe shortening
+    - Webbed toe correction
+    - Corn removal surgery
+    - Reconstructive foot surgery
+    - Minimally invasive foot surgery
+
+brand_voice:
+  tone:
+    - Compassionate
+    - Professional
+    - Educational
+    - Trustworthy
+
+  style:
+    - Patient-focused
+    - Easy to understand
+    - Evidence-based
+    - Reassuring
+
+  audience_level:
+    Patients and caregivers with little to moderate medical knowledge
+
+approved_facts:
+  - Serves patients throughout Metro Detroit
+  - Locations in Livonia and Royal Oak
+  - Offers comprehensive foot and ankle care
+  - Treats pediatric and adult patients
+  - Provides both conservative and surgical treatment options
+  - Focuses on personalized treatment plans
+
+content_rules:
+  - Never diagnose a patient online
+  - Encourage evaluation by a podiatrist
+  - Do not guarantee treatment outcomes
+  - Do not invent success rates
+  - Do not invent certifications or awards
+  - Explain medical topics in plain English
+  - Keep content medically accurate and patient friendly
+  - Avoid fear-based language
+  - Include local relevance naturally
+  - Follow current medical best practices
+
+preferred_terms:
+  - Podiatrist
+  - Foot and ankle specialist
+  - Foot pain treatment
+  - Heel pain treatment
+  - Plantar fasciitis
+  - Custom orthotics
+  - Pediatric foot care
+  - Sports injury treatment
+  - Diabetic foot care
+
+avoid_terms:
+  - Miracle cure
+  - Guaranteed results
+  - Permanent cure
+  - Best doctor
+  - Pain-free surgery
+  - Instant recovery
+
+default_seo:
+  primary_market: Metro Detroit
+  primary_locations:
+    - Livonia
+    - Royal Oak
+  preferred_word_count: 1800
+  default_tone: Professional

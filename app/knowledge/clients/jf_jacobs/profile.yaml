@@ -1,0 +1,112 @@
+client_id: jf_jacobs
+
+business_name: J.F. Jacobs, Inc.
+
+industry: Commercial HVAC, Refrigeration, and Boiler Services
+
+primary_location: Livonia, Michigan
+
+website: https://jfjacobsinc.net
+
+company_details:
+  founded_year: 1980
+  ownership: Family-owned
+  service_type: Commercial, industrial, and institutional only
+  emergency_service: 24-hour emergency service
+
+service_areas:
+  - Wayne County
+  - Oakland County
+  - Macomb County
+  - Southeast Michigan
+
+target_audiences:
+  - Facility managers
+  - Property managers
+  - Restaurant owners
+  - Grocery store operators
+  - Industrial facility managers
+  - Institutional decision-makers
+  - Commercial building owners
+
+services:
+  - Commercial HVAC
+  - Commercial refrigeration
+  - Commercial boilers
+  - Preventative maintenance
+  - 24-hour emergency service
+
+refrigeration_services:
+  - Walk-in coolers
+  - Walk-in freezers
+  - Reach-in coolers
+  - Reach-in freezers
+  - Ice machines
+  - Supermarket refrigeration
+  - Commercial kitchen refrigeration
+  - Refrigeration preventative maintenance
+
+hvac_services:
+  - Commercial heating
+  - Commercial air conditioning
+  - Server room air conditioning
+  - Kitchen exhaust systems
+  - Make-up air systems
+  - HVAC preventative maintenance
+
+boiler_services:
+  - Commercial boiler repair
+  - Commercial boiler maintenance
+  - Commercial boiler replacement
+
+brand_voice:
+  tone:
+    - Professional
+    - Knowledgeable
+    - Dependable
+    - Straightforward
+  style:
+    - Clear
+    - Authoritative
+    - Practical
+    - Locally relevant
+  audience_level: Business decision-makers and facility professionals
+
+approved_facts:
+  - Family-owned company
+  - Serving Southeast Michigan since 1980
+  - More than 45 years of experience
+  - Serves commercial, industrial, and institutional clients only
+  - Provides 24-hour emergency service
+  - Services Wayne, Oakland, and Macomb counties
+
+content_rules:
+  - Do not position the company as a residential HVAC contractor
+  - Do not invent pricing, certifications, guarantees, awards, or service claims
+  - Emphasize commercial expertise
+  - Use Southeast Michigan locations naturally
+  - Keep technical explanations understandable to business decision-makers
+  - Avoid exaggerated marketing language
+  - Do not claim statewide or nationwide service
+  - Do not invent specific response times
+  - Do not invent warranties or financing options
+
+preferred_terms:
+  - Commercial HVAC contractor
+  - Commercial refrigeration contractor
+  - Commercial boiler contractor
+  - Preventative maintenance
+  - Southeast Michigan
+  - Metro Detroit
+
+avoid_terms:
+  - Residential HVAC
+  - Home furnace repair
+  - Home air conditioning
+  - Residential refrigeration
+
+default_seo:
+  primary_market: Southeast Michigan
+  primary_city: Livonia
+  preferred_word_count: 1500
+  default_tone: Professional
